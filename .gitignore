@@ -1,9 +1,7 @@
 __pycache__/
 *.py[cod]
+*$py.class
 .venv/
-.env
-.env.*
-results/*/*/deal_room/
-results/*/*/output/*.docx
-results/*/*/output/*.xlsx
+venv/
 .DS_Store
+.pytest_cache/
