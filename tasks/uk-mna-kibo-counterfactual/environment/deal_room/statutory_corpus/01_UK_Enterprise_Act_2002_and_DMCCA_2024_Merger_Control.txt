@@ -1,19 +1,188 @@
-UNITED KINGDOM STATUTORY EXTRACT: ENTERPRISE ACT 2002 (PART 3) AS AMENDED BY THE
-DIGITAL MARKETS, COMPETITION AND CONSUMERS ACT 2024 (IN FORCE 1 JANUARY 2025)
+ENTERPRISE ACT 2002; DIGITAL MARKETS, COMPETITION AND CONSUMERS ACT 2024
+Official text from https://www.legislation.gov.uk/, as in force on 18 December 2026. Editorial notes are left out.
+Dots mark repealed text. Contains public sector information licensed under the Open Government Licence v3.0.
+Extracts only: other provisions of these Acts may apply.
 
-1. Voluntary & Non-Suspensory Merger Notification Regime (Sections 22, 23 & 33):
-Unlike mandatory suspensory regimes, the UK merger control regime administered by the Competition and Markets
-Authority (CMA) is VOLUNTARY and NON-SUSPENSORY. There is no statutory requirement to notify the CMA or suspend
-completion prior to closing (save under the separate National Security and Investment Act 2021 where applicable).
 
-2. Jurisdictional Thresholds (Section 23 as amended by DMCCA 2024 Schedule 4, effective 1 January 2025):
-A relevant merger situation arises only if:
-  (a) Turnover Test: The UK turnover of the enterprise being taken over exceeds GBP 100,000,000 (increased from GBP 70M);
-  (b) Share of Supply Test: The merger creates or enhances a 25% or greater share of supply in the UK (provided at least
-      one party has UK turnover exceeding GBP 10,000,000); OR
-  (c) Hybrid Acquirer Test: One party has >= 33% share of UK supply AND > GBP 350,000,000 UK turnover.
+--------------------------------------------------------------------------------
+Enterprise Act 2002
+Source: https://www.legislation.gov.uk/ukpga/2002/40/section/22/2026-12-18
 
-3. Statutory Small-Merger Safe Harbour (DMCCA 2024):
-A transaction is statutorily exempt from CMA merger jurisdiction under the Safe Harbour where EACH merging party's
-UK turnover is GBP 10,000,000 or less. Inserting a mandatory suspensory CMA Condition Precedent where both parties
-are below GBP 10,000,000 is legally unfounded.
+[Duty to make references in relation to completed mergers]
+22 (1) The CMA shall, subject to subsections (2) and (3), make a reference to its chair for the constitution of a group under Schedule 4 to the Enterprise and Regulatory Reform Act 2013 if the CMA believes that it is or may be the case that—
+    (a) a relevant merger situation has been created; and
+    (b) the creation of that situation has resulted, or may be expected to result, in a substantial lessening of competition within any market or markets in the United Kingdom for goods or services.
+  (1A) The CMA must make a reference to its chair for the constitution of a group under Schedule 4 to the Enterprise and Regulatory Reform Act 2013 if the CMA has decided, under section 34ZF(2), to accept a fast-track reference request.
+  (2) The CMA may decide not to make a reference under subsection (1) if it believes that—
+    (a) the market concerned is not, or the markets concerned are not, of sufficient importance to justify the making of a reference ...; or
+    (b) any relevant customer benefits in relation to the creation of the relevant merger situation concerned outweigh the substantial lessening of competition concerned and any adverse effects of the substantial lessening of competition concerned.
+  (3) No reference shall be made under subsection (1) if—
+    (za) the period within which the CMA is required by section 34ZA to decide whether the duty to make the reference applies has expired without such a decision having been made;
+    (a) the making of the reference is prevented by section . . . 74(1) ... or paragraph 4 of Schedule 7;
+    (b) the CMA is considering whether to accept undertakings under section 73 instead of making such a reference;
+    (c) the relevant merger situation concerned is being, or has been, dealt with in connection with a reference made under section 33 ...; or
+    (d) a notice under section 42(2) is in force in relation to the matter or the matter to which such a notice relates has been finally determined under Chapter 2 otherwise than in circumstances in which a notice is then given to the CMA under section 56(1); or
+    (e) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    (f) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (3A) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (4) A reference under this section shall, in particular, specify—
+    (a) the enactment under which it is made; and
+    (b) the date on which it is made.
+  (5) The references in this section to the creation of a relevant merger situation shall be construed in accordance with section 23, the reference in subsection (2) of this section to relevant customer benefits shall be construed in accordance with section 30 and the reference in subsection (3) of this section to a matter to which a notice under section 42(2) relates being finally determined under Chapter 2 shall be construed in accordance with section 43(4) and (5).
+  (6) In this Part “market in the United Kingdom” includes—
+    (a) so far as it operates in the United Kingdom or a part of the United Kingdom, any market which operates there and in another country or territory or in a part of another country or territory; and
+    (b) any market which operates only in a part of the United Kingdom;
+  and references to a market for goods or services include references to a market for goods and services.
+  (7) In this Part “the decision-making authority” means—
+    (a) in the case of a reference or possible reference under this section or section 33 ..., the CMA; and
+    (b) in the case of a notice or possible notice under section 42(2) or 59(2) or a reference or possible reference under section 45 or 62, the CMA or (as the case may be) the Secretary of State.
+
+--------------------------------------------------------------------------------
+Enterprise Act 2002
+Source: https://www.legislation.gov.uk/ukpga/2002/40/section/23/2026-12-18
+
+[Relevant merger situations]
+23 (1) For the purposes of this Part, a relevant merger situation has been created if—
+    (a) two or more enterprises have ceased to be distinct enterprises at a time or in circumstances falling within section 24; and
+    (b) the value of the turnover in the United Kingdom of the enterprise being taken over exceeds £100 million.
+  (2) For the purposes of this Part, a relevant merger situation has also been created if—
+    (a) two or more enterprises have ceased to be distinct enterprises at a time or in circumstances falling within section 24; ...
+    (b) as a result, one or both of the conditions mentioned in subsections (3) and (4) below prevails or prevails to a greater extent ; and
+    (c) the value of the turnover in the United Kingdom of—
+      (i) the enterprise being taken over, or
+      (ii) any other enterprise concerned,
+    exceeds £10 million.
+  (2A) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (2B) For the purposes of subsection (2)(c)(ii), any turnover of any other enterprise concerned that is also turnover of the enterprise being taken over is to be ignored.
+  (3) The condition mentioned in this subsection is that, in relation to the supply of goods of any description, at least one-quarter of all the goods of that description which are supplied in the United Kingdom, or in a substantial part of the United Kingdom—
+    (a) are supplied by one and the same person or are supplied to one and the same person; or
+    (b) are supplied by the persons by whom the enterprises concerned are carried on, or are supplied to those persons.
+  (4) The condition mentioned in this subsection is that, in relation to the supply of services of any description, the supply of services of that description in the United Kingdom, or in a substantial part of the United Kingdom, is to the extent of at least one-quarter—
+    (a) supply by one and the same person, or supply for one and the same person; or
+    (b) supply by the persons by whom the enterprises concerned are carried on, or supply for those persons.
+  (4A) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (4B) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (4C) For the purposes of this Part, a relevant merger situation has also been created if—
+    (a) two or more enterprises have ceased to be distinct enterprises at a time or in circumstances falling within section 24; and
+    (b) each of the conditions mentioned in subsections (4D) to (4F) is satisfied.
+  (4D) The condition mentioned in this subsection is that, were it not for the enterprises concerned ceasing to be distinct enterprises, in relation to the supply of goods or services of any description, at least 33 per cent of all the goods or (as the case may be) services of that description which are supplied in the United Kingdom, or in a substantial part of the United Kingdom, would be supplied—
+    (a) by the person or persons by whom one of the enterprises concerned (“E”) would be carried on, or
+    (b) to that person or those persons,
+  in connection with E or any other enterprise concerned with which E is under common ownership or common control.
+  (4E) The condition mentioned in this subsection is that the total value of the turnover in the United Kingdom of E exceeds £350 million.
+  (4F) The condition mentioned in this subsection is that, were it not for the enterprises concerned ceasing to be distinct enterprises, an enterprise within subsection (4G) would satisfy one or more of the following additional conditions—
+    (a) the enterprise would be carried on by a body of persons corporate or unincorporate formed or recognised under the law of any part of the United Kingdom;
+    (b) the activities, or part of the activities, of the enterprise would be carried on in the United Kingdom;
+    (c) the person, or persons, by whom the enterprise would be carried on supply goods or services to a person or persons in the United Kingdom in connection with the enterprise.
+  (4G) The following enterprises are within this subsection—
+    (a) any enterprise concerned other than—
+      (i) E, or
+      (ii) any other enterprise with which E is under common ownership or common control;
+    (b) any enterprise concerned that, as a result of the enterprises concerned ceasing to be distinct enterprises, a person or group of persons may be treated as having brought under their control by virtue of section 26(4).
+  (5) For the purpose of deciding whether the proportion of one-quarter mentioned in subsection (3) or (4) , or of 33 per cent mentioned in subsection (4D), is fulfilled with respect to goods or (as the case may be) services of any description, the decision-making authority shall apply such criterion (whether value, cost, price, quantity, capacity, number of workers employed or some other criterion, of whatever nature), or such combination of criteria, as the decision-making authority considers appropriate.
+  (6) References in subsections (3) , (4), (4D) and (4F)(c) to the supply of goods or (as the case may be) services shall, in relation to goods or services of any description which are the subject of different forms of supply, be construed in whichever of the following ways the decision-making authority considers appropriate—
+    (a) as references to any of those forms of supply taken separately;
+    (b) as references to all those forms of supply taken together; or
+    (c) as references to any of those forms of supply taken in groups.
+  (7) For the purposes of subsection (6) the decision-making authority may treat goods or services as being the subject of different forms of supply whenever—
+    (a) the transactions concerned differ as to their nature, their parties, their terms or their surrounding circumstances; and
+    (b) the difference is one which, in the opinion of the decision-making authority, ought for the purposes of that subsection to be treated as a material difference.
+  (8) The criteria for deciding when goods or services can be treated, for the purposes of this section, as goods or services of a separate description shall be such as in any particular case the decision-making authority considers appropriate in the circumstances of that case.
+  (9) For the purposes of this Chapter, the question whether a relevant merger situation has been created shall be determined as at—
+    (a) in the case of a reference which is treated as having been made under section 22 by virtue of section 37(2), such time as the CMA may determine; and
+    (b) in any other case, immediately before the time when the reference has been, or is to be, made.
+  (10) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+--------------------------------------------------------------------------------
+Enterprise Act 2002
+Source: https://www.legislation.gov.uk/ukpga/2002/40/section/33/2026-12-18
+
+[Duty to make references in relation to anticipated mergers]
+33 (1) The CMA shall, subject to subsections (2) and (3), make a reference to its chair for the constitution of a group under Schedule 4 to the Enterprise and Regulatory Reform Act 2013 if the CMA believes that it is or may be the case that—
+    (a) arrangements are in progress or in contemplation which, if carried into effect, will result in the creation of a relevant merger situation; and
+    (b) the creation of that situation may be expected to result in a substantial lessening of competition within any market or markets in the United Kingdom for goods or services.
+  (1A) The CMA must make a reference to its chair for the constitution of a group under Schedule 4 to the Enterprise and Regulatory Reform Act 2013 if the CMA has decided, under section 34ZF(3), to accept a fast-track reference request.
+  (2) The CMA may decide not to make a reference under subsection (1) if it believes that—
+    (a) the market concerned is not, or the markets concerned are not, of sufficient importance to justify the making of a reference ...;
+    (b) the arrangements concerned are not sufficiently far advanced, or are not sufficiently likely to proceed, to justify the making of a reference ...; or
+    (c) any relevant customer benefits in relation to the creation of the relevant merger situation concerned outweigh the substantial lessening of competition concerned and any adverse effects of the substantial lessening of competition concerned.
+  (3) No reference shall be made under subsection (1) if—
+    (za) the period within which the CMA is required by section 34ZA to decide whether the duty to make the reference applies has expired without such a decision having been made;
+    (a) the making of the reference is prevented by section . . . 74(1) ... or paragraph 4 of Schedule 7;
+    (b) the CMA is considering whether to accept undertakings under section 73 instead of making such a reference;
+    (c) the arrangements concerned are being, or have been, dealt with in connection with a reference made under section 22 ...; or
+    (d) a notice under section 42(2) is in force in relation to the matter or the matter to which such a notice relates has been finally determined under Chapter 2 otherwise than in circumstances in which a notice is then given to the CMA under section 56(1); or
+    (e) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    (f) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (3A) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (4) A reference under this section shall, in particular, specify—
+    (a) the enactment under which it is made; and
+    (b) the date on which it is made.
+
+--------------------------------------------------------------------------------
+Enterprise Act 2002
+Source: https://www.legislation.gov.uk/ukpga/2002/40/section/96/2026-12-18
+
+[Merger notices]
+96 (1) A person authorised to do so by regulations under section 101 may give notice to the CMA of arrangements or proposed arrangements which might have resulted or might result in the creation of a relevant merger situation.
+  (2) Any such notice (in this Part a “merger notice”)—
+    (a) shall be in the prescribed form;
+    (aa) shall contain the prescribed information; and
+    (b) shall state that the existence of the proposal has been made public.
+  (2A) Where the CMA is satisfied that a merger notice meets the requirements of subsection (2), it shall give notice to that effect to the person who gave the merger notice.
+  (3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (5) In this section and sections 99(5)(c) and 100(1)(c) “prescribed” means prescribed by the CMA by notice having effect for the time being and published online.
+  (6) In this Part “notified arrangements” means arrangements of which notice is given under subsection (1) above or arrangements not differing from them in any material respect.
+
+--------------------------------------------------------------------------------
+Digital Markets, Competition and Consumers Act 2024
+Source: https://www.legislation.gov.uk/ukpga/2024/13/section/57/2026-12-18
+
+[Duty to report possible mergers etc]
+57 (1) A relevant person (in this Chapter, “P”) must report an event to which subsection (2) or (3) applies (a “reportable event”) to the CMA before the event takes place.
+  (2) This subsection applies to an event where—
+    (a) the event results in P having qualifying status (see section 58) in respect of shares or voting rights in relation to a UK-connected body corporate, and
+    (b) the value of all consideration (see section 59) provided by P, whether before or as part of the event, for shares or voting rights in the UK-connected body corporate is at least £25 million.
+  (3) This subsection applies to an event which consists of the formation by P and at least one other person of a body corporate (in this Chapter, a “joint venture vehicle”) where—
+    (a) P expects or intends that the joint venture vehicle will be a UK-connected body corporate,
+    (b) P has qualifying status in respect of shares or voting rights in relation to the joint venture vehicle, and
+    (c) the total value of—
+      (i) all capital and assets contributed by P to the joint venture vehicle when it is formed, and
+      (ii) all other consideration provided by P, whether directly or indirectly, in relation to the formation of the joint venture vehicle,
+    is at least £25 million.
+  (4) In this Chapter, “relevant person” means—
+    (a) a designated undertaking, or
+    (b) where a designated undertaking is part of a group, any member of that group.
+  (5) In this Chapter, a “UK-connected body corporate” is any body corporate (wherever established or recognised) which—
+    (a) carries on activities in the United Kingdom, or
+    (b) supplies goods or services (whether for consideration or otherwise) to a person or persons in the United Kingdom.
+  (6) For the purposes of subsection (5), anything done by a subsidiary of a body corporate is to be treated as being done by the body corporate.
+  (7) The reference in subsection (3) to an “other person” is to a person who is not—
+    (a) the designated undertaking or part of the designated undertaking, or
+    (b) where the designated undertaking is part of a group, a member of that group.
+  (8) The duty to report an event under subsection (1) is subject to provision made by or under regulations under section 67.
+  (9) For steps that the CMA may take in relation to a possible merger, see—
+    (a) section 33 of EA 2002 (duty to make references in relation to anticipated mergers), and
+    (b) section 72 of that Act (initial enforcement orders).
+
+--------------------------------------------------------------------------------
+Digital Markets, Competition and Consumers Act 2024
+Source: https://www.legislation.gov.uk/ukpga/2024/13/section/58/2026-12-18
+
+[Qualifying status]
+58 (1) For the purposes of section 57(2), an event results in P having qualifying status in respect of shares or voting rights in relation to a UK-connected body corporate where the event results in the percentage of the shares or, as the case may be, the voting rights that P holds in the body corporate increasing—
+    (a) from less than 15% to 15% or more,
+    (b) from 25% or less to more than 25%, or
+    (c) from 50% or less to more than 50%.
+  (2) For the purposes of section 57(3), P has qualifying status in respect of shares or voting rights in relation to a joint venture vehicle where the event results in P holding at least 15% of the shares or, as the case may be, voting rights in the joint venture vehicle.
+  (3) In subsections (1) and (2), references to holding a percentage of shares are—
+    (a) in the case of a body corporate that has a share capital, to holding shares comprised in the issued share capital of the body corporate of a nominal value (in aggregate) of that percentage of the share capital,
+    (b) in the case of a body corporate that does not have a share capital, to holding a right to a share of that percentage of the capital or profits of the body corporate, and
+    (c) in the case of a limited liability partnership, to holding a right to a share of that percentage of any surplus assets of the partnership on a winding up.
+  (4) For the purposes of subsection (3)(c), to the extent that rights to share in any surplus assets of the limited liability partnership on a winding up are not expressly provided for, each member of the partnership is to be treated as holding the right to an equal share of such assets.
+  (5) In subsections (1) and (2), references to voting rights are—
+    (a) in the case of a body corporate that has a share capital, to the rights conferred on shareholders in respect of their shares to vote at general meetings of the body corporate on all or substantially all matters, and
+    (b) in the case of a body corporate that does not have a share capital, to the rights conferred on members to vote at general meetings of the body corporate on all or substantially all matters,
+  and, in the case of a body corporate that does not have general meetings at which matters are decided by such votes, include any rights in relation to the body corporate that have the equivalent effect.
+  (6) A person is to be treated for the purposes of this Chapter as acquiring an interest or right (to the extent that the person would not otherwise be regarded as doing so) where the interest or right becomes treated as held by the person by virtue of Schedule 2.
