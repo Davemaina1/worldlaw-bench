@@ -6,7 +6,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 RUN python3 -m pip install --break-system-packages --no-cache-dir \
-    python-docx==1.1.2 openpyxl==3.1.5 pypdf==5.1.0 lxml==5.3.0 pytest==8.3.4
+    python-docx==1.1.2 openpyxl==3.1.5 pypdf==5.1.0 lxml==5.3.0 formulas==1.3.4
 
 WORKDIR /app
 COPY deal_room/ /app/deal_room/
